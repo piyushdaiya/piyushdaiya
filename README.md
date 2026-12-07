@@ -4,6 +4,7 @@
 </p>
 
 <p align="center">
+  <a href="https://aiconsultus.net"><img src="https://img.shields.io/badge/Website-aiconsultus.net-0A55B3?style=for-the-badge&logo=googlechrome&logoColor=white" alt="aiconsultus.net"></a>
   <a href="https://www.linkedin.com/in/piyush-daiya/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://github.com/clawbot-platform"><img src="https://img.shields.io/badge/Org-clawbot--platform-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="clawbot-platform"></a>
   <a href="https://github.com/openwatchlist-labs"><img src="https://img.shields.io/badge/Org-openwatchlist--labs-1D4ED8?style=for-the-badge&logo=github&logoColor=white" alt="openwatchlist-labs"></a>
@@ -22,7 +23,9 @@
 
 25+ years across financial services, RegTech, enterprise technology, data and risk. I combine executive-level technology strategy with hands-on architecture, proof-of-concept development, implementation and AI/ML governance, and I build the systems I advise on.
 
-More orgs: [vaachak-platform](https://github.com/vaachak-platform) · [sableos-project](https://github.com/sableos-project)
+Services and background: [aiconsultus.net](https://aiconsultus.net)
+
+More orgs: [vaachak-platform](https://github.com/vaachak-platform) ([vaachak.org](https://vaachak.org)) · [sableos-project](https://github.com/sableos-project) ([sableos.org](https://sableos.org))
 
 ---
 
@@ -123,8 +126,8 @@ flowchart LR
 I also build across the stack, from firmware to apps, in my own time. Most of it is on [`aimindseye`](https://github.com/aimindseye) and the orgs below.
 
 - **Rustmix**: open-source Rust firmware for e-paper devices ([rustmix-wave](https://github.com/aimindseye/rustmix-wave) for the Waveshare ESP32-S3 3.97" board, [rustmix-x4-firmware](https://github.com/aimindseye/rustmix-x4-firmware) for the Xteink X4), plus a WearOS navigation remote ([rustmix-watch-remote](https://github.com/aimindseye/rustmix-watch-remote)).
-- **[Vaachak Platform](https://github.com/vaachak-platform)**: an open-source, privacy-first reading ecosystem for e-ink devices. Offline-first Android EPUB reader, encrypted zero-knowledge sync backend, Indian-language and TTS support, and a shared-core Rust OS for ESP32 e-paper devices.
-- **[SableOS Project](https://github.com/sableos-project)**: an experimental privacy- and security-focused Android-compatible mobile OS with narrow privilege boundaries and touch-first and keyboard-first profiles.
+- **[Vaachak Platform](https://github.com/vaachak-platform)** ([vaachak.org](https://vaachak.org)): an open-source, privacy-first reading ecosystem for e-ink devices. Offline-first Android EPUB reader, encrypted zero-knowledge sync backend, Indian-language and TTS support, and a shared-core Rust OS for ESP32 e-paper devices.
+- **[SableOS Project](https://github.com/sableos-project)** ([sableos.org](https://sableos.org)): an experimental privacy- and security-focused Android-compatible mobile OS with narrow privilege boundaries and touch-first and keyboard-first profiles.
 - **Device and AI-wearable experiments**: [rokid-ai-glasses](https://github.com/aimindseye/rokid-ai-glasses), [ESP32-S3 touch-LCD assistant](https://github.com/aimindseye/ESP32-S3-Touch-LCD-1.85C-Assistant), [kobo-aicompanion](https://github.com/piyushdaiya/kobo-aicompanion) and [booxstream](https://github.com/piyushdaiya/booxstream).
 
 </details>
@@ -135,7 +138,6 @@ AI strategy · agentic systems · AI governance and accountability · regulatory
 
 ## 🤝 Work with me
 
-Advisory, architecture reviews, vendor and build-vs-buy evaluations, POCs, AI governance and GenAI risk assessments, and hands-on implementation support for financial institutions, RegTech vendors and compliance teams. Reach me on [LinkedIn](https://www.linkedin.com/in/piyush-daiya/).
+Advisory, architecture reviews, vendor and build-vs-buy evaluations, POCs, AI governance and GenAI risk assessments, and hands-on implementation support for financial institutions, RegTech vendors and compliance teams. Details at [aiconsultus.net](https://aiconsultus.net), or reach me on [LinkedIn](https://www.linkedin.com/in/piyush-daiya/).
 
 <sub>All open-source work here uses synthetic data. It is provided for evaluation and learning, not as production software, regulatory certification or legal advice.</sub>
-
